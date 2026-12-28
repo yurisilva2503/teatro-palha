@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="palha">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agenda Cultural | Grupo de Teatro Palha</title>
+  <meta name="description" content="Agenda cultural do Grupo de Teatro Palha.">
+  <link rel="icon" href="https://static.wixstatic.com/media/4e233a_7939ed262d9d4d20b79915a9058f84c9~mv2.png">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.24/dist/full.min.css" rel="stylesheet" type="text/css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: "#FFF7EC",
+            ink: "#111111",
+            orange: "#FFA948",
+            dark: "#3E2924",
+            gold: "#FED289",
+            muted: "#6E6E6E"
+          },
+          fontFamily: {
+            display: ["ARP Display", "sans-serif"],
+            sans: ["Poppins", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+
+<body class="bg-paper font-sans text-ink inner">
+  <a href="#conteudo" class="btn btn-sm absolute left-3 top-[-4rem] z-50 bg-black text-paper focus:top-3">Pular para o conteúdo</a>
+  <div class="drawer">
+    <input id="menu-drawer" type="checkbox" class="drawer-toggle">
+    <div class="drawer-content flex min-h-screen flex-col">
+      <header data-header class="sticky top-0 z-30 bg-black text-paper">
+        <div class="navbar mx-auto min-h-[4.5rem] w-[min(1280px,calc(100%-1.5rem))] px-0">
+          <div class="navbar-start gap-2">
+            <label for="menu-drawer" class="btn btn-ghost btn-square lg:hidden" aria-label="Abrir menu">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-width="2" d="M4 7h16M4 12h16M4 17h16"/></svg>
+            </label>
+            <a href="index.html" class="flex items-center gap-2 font-semibold">
+              <img src="https://static.wixstatic.com/media/4e233a_7939ed262d9d4d20b79915a9058f84c9~mv2.png" alt="" width="48" height="48" class="h-12 w-12 object-contain">
+              <span>Teatro Palha</span>
+            </a>
+          </div>
+          <div class="navbar-end">
+            <ul class="menu menu-horizontal hidden flex-nowrap items-center gap-0 px-0 lg:flex"><li><a href="index.html" class="whitespace-nowrap px-2 font-semibold uppercase tracking-wide text-[11px] xl:text-xs " >Início</a></li><li><a href="quem-somos.html" class="whitespace-nowrap px-2 font-semibold uppercase tracking-wide text-[11px] xl:text-xs " >Quem somos</a></li><li class="dropdown dropdown-hover dropdown-end"><div tabindex="0" role="button" class="whitespace-nowrap px-2 font-semibold uppercase tracking-wide text-[11px] xl:text-xs ">Escola Livre</div><ul tabindex="0" class="dropdown-content menu z-40 mt-3 w-64 rounded-box bg-black p-2 text-paper shadow-lg"><li><a href="tecendo-sonhos.html" class="">Tecendo Sonhos</a></li><li><a href="tortura.html" class="">Tortura que ela não atura</a></li></ul></li><li><a href="espetaculos.html" class="whitespace-nowrap px-2 font-semibold uppercase tracking-wide text-[11px] xl:text-xs " >Espetáculos</a></li><li><a href="agenda.html" class="whitespace-nowrap px-2 font-semibold uppercase tracking-wide text-[11px] xl:text-xs underline underline-offset-4" aria-current=page>Agenda cultural</a></li><li><a href="em-cena.html" class="whitespace-nowrap px-2 font-semibold uppercase tracking-wide text-[11px] xl:text-xs " >Em cena</a></li><li class="dropdown dropdown-hover dropdown-end"><div tabindex="0" role="button" class="whitespace-nowrap px-2 font-semibold uppercase tracking-wide text-[11px] xl:text-xs ">Acervo</div><ul tabindex="0" class="dropdown-content menu z-40 mt-3 w-64 rounded-box bg-black p-2 text-paper shadow-lg"><li><a href="clipagem.html" class="">Clipagem</a></li><li><a href="videos.html" class="">Vídeos</a></li><li><a href="fotografias.html" class="">Fotografias</a></li></ul></li><li><a href="contato.html" class="whitespace-nowrap px-2 font-semibold uppercase tracking-wide text-[11px] xl:text-xs " >Contato</a></li><li class="dropdown dropdown-hover dropdown-end"><div tabindex="0" role="button" class="whitespace-nowrap px-2 font-semibold uppercase tracking-wide text-[11px] xl:text-xs ">Transparência pública</div><ul tabindex="0" class="dropdown-content menu z-40 mt-3 w-64 rounded-box bg-black p-2 text-paper shadow-lg"><li><a href="termos.html" class="">Termos</a></li><li><a href="editais.html" class="">Editais</a></li></ul></li></ul>
+          </div>
+        </div>
+      </header>
+      <main id="conteudo" class="flex-1">
+
+<section class="bg-paper py-12 md:py-16" id="agenda">
+  <div class="mx-auto w-[min(1180px,calc(100%-2rem))]">
+    <h1 class="text-center font-display text-6xl leading-none md:text-7xl">Agenda Cultural</h1>
+    <div class="mt-8" data-agenda>
+      <form class="rounded-2xl bg-white/70 p-4 md:p-6" autocomplete="off" onsubmit="return false">
+        <button type="button" class="btn btn-ghost mb-3 px-0 text-base font-bold min-[521px]:hidden" data-filters-toggle aria-expanded="false" aria-controls="filters-panel">Filtros de pesquisa <span class="badge badge-sm border-0 bg-orange text-dark" data-filters-badge hidden>0</span></button>
+        <div class="grid gap-3 min-[521px]:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_auto_auto] lg:items-end" id="filters-panel" data-filters-panel>
+          <label class="form-control">
+            <span class="label-text mb-1 text-xs font-semibold uppercase">Palavra-chave</span>
+            <input id="agenda-q" type="search" data-agenda-q placeholder="Escola, bairro ou cidade" class="input input-bordered w-full rounded-full bg-white">
+          </label>
+          <label class="form-control">
+            <span class="label-text mb-1 text-xs font-semibold uppercase">Mês</span>
+            <select id="agenda-month" data-agenda-month class="select select-bordered w-full rounded-full bg-white"><option value="">Todos</option></select>
+          </label>
+          <label class="form-control">
+            <span class="label-text mb-1 text-xs font-semibold uppercase">Cidade</span>
+            <select id="agenda-city" data-agenda-city class="select select-bordered w-full rounded-full bg-white"><option value="">Todas</option></select>
+          </label>
+          <button type="button" class="btn rounded-full border-dark bg-transparent text-dark" data-agenda-clear>Limpar</button>
+          <button type="submit" class="btn rounded-full border-0 bg-dark text-paper" data-agenda-apply>Filtrar</button>
+        </div>
+      </form>
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-3 border-b border-orange/40 pb-3 text-sm">
+        <span data-agenda-count aria-live="polite"></span>
+        <label class="flex items-center gap-2">
+          <span class="text-xs font-semibold uppercase">Ordenar por</span>
+          <select id="agenda-order" data-agenda-order class="select select-bordered select-sm rounded-full bg-white">
+            <option value="asc">Data do evento - crescente</option>
+            <option value="desc">Data do evento - decrescente</option>
+          </select>
+        </label>
+      </div>
+      <div data-agenda-list></div>
+      <p class="py-10 text-center" data-agenda-empty hidden>Nenhum lançamento encontrado para esses filtros.</p>
+    </div>
+  </div>
+</section>
+
+      </main>
+      <footer class="bg-dark text-paper">
+        <div class="mx-auto grid w-[min(1180px,calc(100%-2rem))] gap-8 py-12 sm:grid-cols-2 lg:grid-cols-4">
+          <nav aria-label="Navegação do rodapé">
+            <h2 class="mb-3 font-display text-2xl">Navegue</h2>
+            <ul class="space-y-2 text-sm">
+              <li><a class="link link-hover" href="index.html">Início</a></li>
+              <li><a class="link link-hover" href="quem-somos.html">Quem somos</a></li>
+              <li><a class="link link-hover" href="espetaculos.html">Espetáculos</a></li>
+              <li><a class="link link-hover" href="agenda.html">Agenda cultural</a></li><li><a class="link link-hover" href="em-cena.html">Em cena</a></li>
+              <li><a class="link link-hover" href="contato.html">Contato</a></li>
+            </ul>
+          </nav>
+          <nav aria-label="Projetos">
+            <h2 class="mb-3 font-display text-2xl">Escola Livre</h2>
+            <ul class="space-y-2 text-sm">
+              <li><a class="link link-hover" href="tecendo-sonhos.html">Tecendo Sonhos</a></li>
+              <li><a class="link link-hover" href="tortura.html">Tortura que ela não atura</a></li>
+              <li><a class="link link-hover" href="termos.html">Termos</a></li>
+              <li><a class="link link-hover" href="editais.html">Editais</a></li>
+            </ul>
+          </nav>
+          <div>
+            <h2 class="mb-3 font-display text-2xl">Contato</h2>
+            <ul class="space-y-2 text-sm">
+              <li><a class="link link-hover" href="https://wa.me/5591984155202">WhatsApp (91) 98415-5202</a></li>
+              <li><a class="link link-hover" href="https://wa.me/5591989419117">WhatsApp (91) 98941-9117</a></li>
+              <li><a class="link link-hover" href="mailto:gtpagrupodeteatropalha@gmail.com">gtpagrupodeteatropalha@gmail.com</a></li>
+              <li>Belém-PA</li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="mb-3 font-display text-2xl">Redes</h2>
+            <ul class="space-y-2 text-sm">
+              <li><a class="link link-hover" href="https://www.instagram.com/teatropalha/">Instagram @teatropalha</a></li>
+              <li><a class="link link-hover" href="https://www.youtube.com/@grupodeteatropalhagtpa8956">YouTube</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="border-t border-paper/20 py-4 text-center text-sm">© 2026 Grupo de Teatro Palha. Belém-PA</p>
+      </footer>
+    </div>
+    <div class="drawer-side z-40">
+      <label for="menu-drawer" aria-label="Fechar menu" class="drawer-overlay"></label>
+      <ul class="menu min-h-full w-80 bg-black p-4 text-paper">
+        <li><a href="index.html" class="font-semibold uppercase ">Início</a></li><li><a href="quem-somos.html" class="font-semibold uppercase ">Quem somos</a></li><li><details><summary class="font-semibold uppercase">Escola Livre</summary><ul><li><a href="tecendo-sonhos.html">Tecendo Sonhos</a></li><li><a href="tortura.html">Tortura que ela não atura</a></li></ul></details></li><li><a href="espetaculos.html" class="font-semibold uppercase ">Espetáculos</a></li><li><a href="agenda.html" class="font-semibold uppercase active">Agenda cultural</a></li><li><a href="em-cena.html" class="font-semibold uppercase ">Em cena</a></li><li><details><summary class="font-semibold uppercase">Acervo</summary><ul><li><a href="clipagem.html">Clipagem</a></li><li><a href="videos.html">Vídeos</a></li><li><a href="fotografias.html">Fotografias</a></li></ul></details></li><li><a href="contato.html" class="font-semibold uppercase ">Contato</a></li><li><details><summary class="font-semibold uppercase">Transparência pública</summary><ul><li><a href="termos.html">Termos</a></li><li><a href="editais.html">Editais</a></li></ul></details></li>
+      </ul>
+    </div>
+  </div>
+  
+  <script src="js/nav.js"></script>
+  <script src="js/reveal.js"></script>
+  <script src="js/agenda-data.js"></script>
+  <script src="js/agenda.js"></script>
+
+</body>
+</html>

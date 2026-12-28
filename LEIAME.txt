@@ -1,0 +1,8 @@
+Grupo de Teatro Palha — portal estático.
+
+A documentação completa está em README.md.
+
+Para abrir localmente, na pasta site/:
+  python3 -m http.server 4173
+
+Depois acesse http://127.0.0.1:4173/
